@@ -59,7 +59,7 @@ const About = () => {
           <img
             src="/IMG_6314.jpg"
             alt="Sait Yağız Kaplan"
-            className="object-cover w-full h-full"
+            className="object-contain w-full h-full p-2"
           />
         </motion.div>
       </div>
